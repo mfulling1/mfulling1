@@ -2,7 +2,7 @@
 
 MS Business Analytics candidate at Northeastern University (graduating December 2026), based in Boston.
 I like digging into data on my own and then explaining what I found to technical and non-technical audiences.
-Before analytics I spent two years in client-facing roles (recruiting and real estate), and I hold a BA in English.
+Before analytics I spent nearly three years in client-facing roles (recruiting and real estate), and I hold a BA in English.
 
 ### Projects
 
